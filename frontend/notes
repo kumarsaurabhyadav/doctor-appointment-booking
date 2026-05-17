@@ -1,0 +1,102 @@
+export default function App() {
+  return (
+    <div className="size-full bg-black text-white overflow-auto">
+      <div className="max-w-2xl mx-auto px-6 py-16">
+        {/* Profile Header */}
+        <div className="flex flex-col items-center mb-16">
+          <div className="relative mb-6">
+            <div className="w-32 h-32 rounded-full bg-white/10 flex items-center justify-center border border-white/20">
+              <span className="text-5xl">👤</span>
+            </div>
+            <button className="absolute bottom-0 right-0 w-10 h-10 bg-white/20 rounded-full flex items-center justify-center border-2 border-black hover:bg-white/30 transition-colors">
+              <span>📷</span>
+            </button>
+          </div>
+          <h1 className="text-white mb-1">Edward Vincent</h1>
+          <p className="text-white/50">Patient ID: #HOS2024</p>
+        </div>
+
+        {/* Contact Information */}
+        <div className="mb-12">
+          <h2 className="text-white/40 uppercase tracking-wider mb-6">
+            Contact Information
+          </h2>
+          <div className="space-y-4">
+            <div className="flex justify-between py-3 border-b border-white/10">
+              <span className="text-white/60">Email</span>
+              <span className="text-white">
+                richardjameswap@gmail.com
+              </span>
+            </div>
+            <div className="flex justify-between py-3 border-b border-white/10">
+              <span className="text-white/60">Phone</span>
+              <span className="text-white">
+                +1 123 456 7890
+              </span>
+            </div>
+            <div className="flex justify-between py-3 border-b border-white/10">
+              <span className="text-white/60">Address</span>
+              <span className="text-white text-right">
+                57th Cross, Richmond Circle, Church Road, London
+              </span>
+            </div>
+          </div>
+        </div>
+
+        {/* Basic Information */}
+        <div className="mb-12">
+          <h2 className="text-white/40 uppercase tracking-wider mb-6">
+            Basic Information
+          </h2>
+          <div className="space-y-4">
+            <div className="flex justify-between py-3 border-b border-white/10">
+              <span className="text-white/60">Gender</span>
+              <span className="text-white">Male</span>
+            </div>
+            <div className="flex justify-between py-3 border-b border-white/10">
+              <span className="text-white/60">
+                Date of Birth
+              </span>
+              <span className="text-white">20 July, 2024</span>
+            </div>
+            <div className="flex justify-between py-3 border-b border-white/10">
+              <span className="text-white/60">Blood Group</span>
+              <span className="text-white">O+</span>
+            </div>
+          </div>
+        </div>
+
+        {/* Medical Information */}
+        <div className="mb-12">
+          <h2 className="text-white/40 uppercase tracking-wider mb-6">
+            Medical Information
+          </h2>
+          <div className="space-y-4">
+            <div className="flex justify-between py-3 border-b border-white/10">
+              <span className="text-white/60">
+                Registration Date
+              </span>
+              <span className="text-white">15 March, 2024</span>
+            </div>
+            <div className="flex justify-between py-3 border-b border-white/10">
+              <span className="text-white/60">
+                Last Appointment
+              </span>
+              <span className="text-white">10 April, 2026</span>
+            </div>
+          </div>
+        </div>
+
+        {/* Action Buttons */}
+        <div className="flex gap-4">
+          <button className="flex-1 px-6 py-3 rounded-lg border border-white/20 text-white hover:bg-white/10 transition-colors">
+            Edit Profile
+          </button>
+          <button className="flex-1 px-6 py-3 rounded-lg bg-white text-black hover:bg-white/90 transition-colors">
+            Save Changes
+          </button>
+        </div>
+      </div>
+    </div>
+  );
+}
